@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "feat: setup iniziale progetto gestione laboratorio"
+
+git remote add origin https://github.com/<utente>/lab-prenotazioni.git
+git branch -M main
+git push -u origin main
